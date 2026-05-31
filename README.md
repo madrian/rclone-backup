@@ -4,7 +4,7 @@ This is a simple script that runs [`rclone`](https://rclone.org/) to backup a fo
 
 ## Blog
 
-I posted a blog on how this script was developed and some explanations on the rclone commands. You can read the blog [here](https://eidorian.com/).
+I posted a blog on how this script was developed and some explanations on the rclone commands. You can read the blog [here](https://eidorian.com/posts/rclone-backup-dir-for-backup-versioning/).
 
 ## Setup
 
